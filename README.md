@@ -27,5 +27,5 @@ I specialize in transforming complex, multi-source data into structured relation
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** [linkedin.com/in/premsai-vollala](https://linkedin.com)
+* **LinkedIn:** [linkedin.com/in/premsai-vollala](https://linkedin.com/in/premsai-vollala)
 * **GitHub:** [github.com/Premsai-Vollala](https://github.com/Premsai-Vollala)
