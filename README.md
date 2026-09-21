@@ -1,28 +1,20 @@
-# Hi, I'm Premsai Vollala 👋
+# E-Commerce Revenue & Customer Retention Analysis
 
-Aspiring Data Analyst focused on transforming business data into clear, actionable insights through structured analysis, clean modeling, and interactive dashboards.
-
----
-
-### 🛠️ Technical Toolkit
-* **Languages & Querying:** SQL (PostgreSQL, MySQL), Python (Pandas, NumPy, Matplotlib, Seaborn)
-* **Spreadsheets & Modeling:** Microsoft Excel (Advanced Formulas, PivotTables, Power Query), Google Sheets
-* **Visualization & BI:** Power BI, Interactive Dashboards
-* **Core Competencies:** Exploratory Data Analysis (EDA), Data Cleaning, Business Reporting, KPI Tracking
+## 📌 Project Overview
+This project analyzes multi-table transactional e-commerce data using MySQL to uncover primary revenue drivers, customer lifetime value (LTV) distribution, repeat purchase velocity, and retention drop-offs over time.
 
 ---
 
-### 📂 Featured Projects
-* **[Project 1: Sales Performance & KPI Dashboard]**  
-  *Cleaned, aggregated, and modeled multi-year transaction data to track growth, regional margins, and product profitability.*  
-  *(Link to repository coming soon)*
-
-* **[Project 2: Customer Churn & Retention Analysis]**  
-  *Used SQL queries and Python to segment customer groups, identify drop-off drivers, and recommend retention strategies.*  
-  *(Link to repository coming soon)*
+## 🛠️ Tech Stack & Key Concepts
+* **Database Engine:** MySQL
+* **Core Concepts:** Relational Database Design, Primary/Foreign Key Relationships, Multi-Table Joins, CTEs, Data Aggregations
+* **Window Functions:** `DENSE_RANK()`, `ROW_NUMBER()`, `LAG()`
+* **Analytics Applications:** Customer Lifetime Value (LTV) Segmentation, 45-Day Cohort Retention Tracking, Product Margin Contribution
 
 ---
 
-### 📬 Connect With Me
-* **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com)
-* **Email:** premsaivollala35@gmail.com
+## 📂 Repository Structure
+```text
+├── schema.sql           # Database initialization, table definitions, foreign keys & seed data
+├── queries.sql          # Analytical queries (CTEs, window functions, retention models)
+└── README.md            # Project documentation and summary
