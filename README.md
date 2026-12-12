@@ -15,16 +15,9 @@ I specialize in transforming complex, multi-source data into structured relation
 ---
 
 ### 🚀 Featured Analytics Projects
-* **[E-Commerce Revenue & Retention Analysis (SQL)](https://github.com/Premsai-Vollala/ecommerce-revenue-customer-retention-sql)**  
-  *Analyzed customer lifetime value (LTV), cohort retention velocities, and product margins across multi-table relational databases using advanced MySQL window functions and CTEs.*
-
-* **[Enterprise Workforce Retention Dashboard (Power BI)](https://github.com/Premsai-Vollala/workforce-retention-powerbi-analysis)**  
-  *Engineered an end-to-end HR retention reporting suite leveraging custom DAX measures, time-intelligence modeling, and actionable turnover root-cause isolation.*
-
-* **[Quick-Commerce FMCG Inventory & Stockout Analysis (Excel)](https://github.com/Premsai-Vollala/fmcg-inventory-stockout-analysis)**  
-  *Developed automated stockout monitoring, safety stock thresholds, and SKU fulfillment reorder logic via Power Query.*
-
----
+-Commerce Customer Retention Analysis (SQL, Python): repeat purchase rate and the effect of late delivery on reviews, using SQL joins and window functions on the Olist public dataset.
+HR Attrition & Retention Dashboard (Power BI): attrition by tenure, overtime and satisfaction, with DAX measures and a date table.
+Retail Demand and Reorder Analysis (Python): product revenue concentration, returns and reorder-point modelling on the UCI Online Retail II public dataset.
 
 ### 📫 Connect With Me
 * **LinkedIn:** [linkedin.com/in/premsai-vollala](https://linkedin.com/in/premsai-vollala)
