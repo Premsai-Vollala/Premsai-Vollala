@@ -15,10 +15,9 @@ I specialize in transforming complex, multi-source data into structured relation
 ---
 
 ### 🚀 Featured Analytics Projects
--Commerce Customer Retention Analysis (SQL, Python): repeat purchase rate and the effect of late delivery on reviews, using SQL joins and window functions on the Olist public dataset.
-HR Attrition & Retention Dashboard (Power BI): attrition by tenure, overtime and satisfaction, with DAX measures and a date table.
-Retail Demand and Reorder Analysis (Python): product revenue concentration, returns and reorder-point modelling on the UCI Online Retail II public dataset.
-
+* **[E-Commerce Customer Retention Analysis (SQL, Python)](https://github.com/Premsai-Vollala/ecommerce-revenue-customer-retention-sql):** repeat purchase rate and the effect of late delivery on reviews, using SQL joins and window functions on the Olist public dataset.
+* **[HR Attrition & Retention Dashboard (Power BI)](https://github.com/Premsai-Vollala/workforce-retention-powerbi-analysis):** attrition by tenure, overtime and satisfaction, with DAX measures and a date table.
+* **[Retail Demand and Reorder Analysis (Python)](https://github.com/Premsai-Vollala/fmcg-inventory-stockout-analysis):** product revenue concentration, returns and reorder-point modelling on the UCI Online Retail II public dataset.
 ### 📫 Connect With Me
 * **LinkedIn:** [linkedin.com/in/premsai-vollala](https://linkedin.com/in/premsai-vollala)
 * **GitHub:** [github.com/Premsai-Vollala](https://github.com/Premsai-Vollala)
