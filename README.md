@@ -7,10 +7,10 @@ I specialize in transforming complex, multi-source data into structured relation
 ---
 
 ### 🛠️ Technical Stack
-* **Databases & Querying:** MySQL, PostgreSQL (Relational schema design, CTEs, Window Functions, Stored Procedures)
-* **Business Intelligence:** Microsoft Power BI, DAX, Star Schema Modeling, Power Query ETL
-* **Spreadsheet Analytics:** Advanced Excel, PivotTables, Dynamic Financial & Inventory Modeling
-* **Programming & Libraries:** Python (Pandas, NumPy, Matplotlib, Seaborn)
+* **SQL:** joins, aggregations, CTEs, window functions
+* **Business Intelligence:** Power BI, DAX, Power Query
+* **Spreadsheets:** Excel (PivotTables, lookups)
+* **Python:** pandas, matplotlib
 
 ---
 
